@@ -5,6 +5,8 @@ jour et images d'arrière-plan. Ce dépôt est **public** : n'y mettre aucun mot
 passe, aucune clé, aucune donnée personnelle, et seulement des images dont on a
 le droit de diffusion.
 
+Seule exception : les coordonnées de l'éditeur dans les textes légaux.
+
 ## Organisation
 
     manifest.json              version et liste des fichiers
@@ -12,6 +14,8 @@ le droit de diffusion.
     data/pensees_du_jour.json  [{ "jour": "MM-JJ", "texte": "…", "auteur": "…", "source": "…", "theme": "…" }]
     data/images.json           liste des images
     images/<categorie>/        fichiers des images
+    legal/                     textes légaux publiés (GitHub Pages), générés depuis
+                               le projet : python tool/legal/build_html.py
 
 ## manifest.json
 
