@@ -1,0 +1,4 @@
+{
+  "version": 1,
+  "fichiers": ["data/versets_du_jour.json", "data/pensees_du_jour.json", "data/images.json"]
+}
