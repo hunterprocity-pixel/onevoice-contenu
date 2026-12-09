@@ -1,4 +1,20 @@
 {
-  "version": 1,
-  "fichiers": ["data/versets_du_jour.json", "data/pensees_du_jour.json", "data/images.json"]
+  "version": 2,
+  "fichiers": [
+    {
+      "chemin": "data/images.json",
+      "taille": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "chemin": "data/pensees_du_jour_360.json",
+      "taille": 261904,
+      "sha256": "5e69e91b393f2a9376647263a5492a7b8b055167e074f081bb29f60e67d815d8"
+    },
+    {
+      "chemin": "data/versets_du_jour_360.json",
+      "taille": 204763,
+      "sha256": "6eac90b148920941286eee1d2f0519e95c81b7b02b3796c43930ad6c47be2e18"
+    }
+  ]
 }
