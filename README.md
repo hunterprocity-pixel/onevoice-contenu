@@ -9,20 +9,17 @@ Seule exception : les coordonnées de l'éditeur dans les textes légaux.
 
 ## Organisation
 
-    manifest.json              version et liste des fichiers
-    data/versets_du_jour.json  [{ "jour": "MM-JJ", "reference": "Jean 3:16", "theme": "…" }]
-    data/pensees_du_jour.json  [{ "jour": "MM-JJ", "texte": "…", "auteur": "…", "source": "…", "theme": "…" }]
-    data/images.json           liste des images
-    images/<categorie>/        fichiers des images
-    legal/                     textes légaux publiés (GitHub Pages), générés depuis
-                               le projet : python tool/legal/build_html.py
+    manifest.json                    version + chemin, taille et SHA-256 de chaque fichier
+    manifest.sig                     signature Ed25519 de manifest.json
+    data/versets_du_jour_360.json    { meta, categories, versets: [360 entrées, jour 1 à 360] }
+    data/pensees_du_jour_360.json    { meta, categories, pensees: [360 entrées, jour 1 à 360] }
+    data/images.json                 liste des images
+    images/<categorie>/              fichiers des images
+    legal/                           textes légaux publiés (GitHub Pages)
 
-## manifest.json
-
-    {
-      "version": 1,
-      "fichiers": ["data/versets_du_jour.json", "data/pensees_du_jour.json", "data/images.json"]
-    }
+**Ne rien modifier à la main sans re-signer** : l'application refuse un contenu dont la
+signature ou les empreintes ne correspondent pas. Procédure complète (en français) :
+`docs/procedure_contenu.md` du projet de l'application. La clé privée n'est jamais dans ce dépôt.
 
 ## images.json
 
@@ -35,11 +32,11 @@ Seule exception : les coordonnées de l'éditeur dans les textes légaux.
       }
     ]
 
-`url` : chemin dans ce dépôt ou adresse complète `https://…`. `categorie` :
-`verset`, `pensee`, `bible`, `ja`, `hymnes` ou `communaute`. `credit` et
+`url` : chemin dans ce dépôt (jamais l'adresse d'un autre site). `categorie` :
+`verset`, `pensee`, `bible`, `ja`, `hymnes`, `communaute` ou `media`. `credit` et
 `lien_credit` sont facultatifs.
 
 ## Règle
 
-**Augmenter `version` dans `manifest.json` à chaque modification**, sinon
-l'application ne relit rien.
+À chaque modification : `dart run tool/contenu/contenu.dart signer --depot .` depuis le projet
+de l'application (augmente la version et signe), puis commit et push.
