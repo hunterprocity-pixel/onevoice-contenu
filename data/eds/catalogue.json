@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "trimestres": [
+    {"id": "2026-04", "titre": "Le don de prophétie", "periode": "Octobre · Novembre · Décembre 2026", "debut": "2026-09-26", "fin": "2026-12-25", "couleur": "#5A2C32", "couverture": "data/eds/2026-04/couverture.webp", "statut": "disponible", "fichier": "data/eds/2026-04/trimestre.json"},
+    {"id": "2026-03", "titre": "1 et 2 Corinthiens", "periode": "Juillet · Août · Septembre 2026", "debut": "2026-06-27", "fin": "2026-09-25", "couleur": "#605045", "statut": "bientot"},
+    {"id": "2026-02", "titre": "Grandir dans sa relation avec Dieu", "periode": "Avril · Mai · Juin 2026", "debut": "2026-03-28", "fin": "2026-06-26", "couleur": "#0A454E", "statut": "bientot"},
+    {"id": "2026-01", "titre": "Unir le ciel et la terre", "periode": "Janvier · Février · Mars 2026", "debut": "2025-12-27", "fin": "2026-03-27", "couleur": "#2E4161", "statut": "bientot"},
+    {"id": "2025-04", "titre": "Leçons de foi du livre de Josué", "periode": "Octobre · Novembre · Décembre 2025", "debut": "2025-09-27", "fin": "2025-12-26", "couleur": "#5A2C32", "statut": "bientot"}
+  ]
+}
