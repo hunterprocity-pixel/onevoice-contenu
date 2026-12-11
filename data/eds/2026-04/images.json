@@ -1,0 +1,174 @@
+{
+ "version": 1,
+ "semaines": [
+  {
+   "semaine": 1,
+   "mots_cles": [
+    "création",
+    "lumière",
+    "parole"
+   ],
+   "image": "data/eds/2026-04/semaines/01.webp",
+   "source": "Image officielle de la leçon (Adventech)",
+   "auteur": "Adventech",
+   "licence": "Droits réservés, sans accord écrit (voir droits_contenus.md)",
+   "pourquoi": "La Terre au soleil levant : le Créateur qui parle à sa création."
+  },
+  {
+   "semaine": 2,
+   "mots_cles": [
+    "appel",
+    "envoyé",
+    "aube"
+   ],
+   "image": "data/eds/2026-04/images/02.webp",
+   "source": "https://www.pexels.com/photo/3415663/",
+   "auteur": "Airam Dato-on",
+   "licence": "Licence Pexels (usage libre)",
+   "pourquoi": "Une personne seule face à la lumière du matin : « Me voici, envoie-moi » (És 6:8)."
+  },
+  {
+   "semaine": 3,
+   "mots_cles": [
+    "rouleau",
+    "jarre",
+    "Ancien Testament"
+   ],
+   "image": "data/eds/2026-04/semaines/03.webp",
+   "source": "Image officielle de la leçon (Adventech)",
+   "auteur": "Adventech",
+   "licence": "Droits réservés, sans accord écrit (voir droits_contenus.md)",
+   "pourquoi": "Un rouleau dans une jarre de terre : les écrits des prophètes d’Israël."
+  },
+  {
+   "semaine": 4,
+   "mots_cles": [
+    "parchemin",
+    "plume",
+    "Nouveau Testament"
+   ],
+   "image": "data/eds/2026-04/semaines/04.webp",
+   "source": "Image officielle de la leçon (Adventech)",
+   "auteur": "Adventech",
+   "licence": "Droits réservés, sans accord écrit (voir droits_contenus.md)",
+   "pourquoi": "Parchemin, plume et encre : les lettres et les messages des premiers chrétiens."
+  },
+  {
+   "semaine": 5,
+   "mots_cles": [
+    "révélation",
+    "horizon",
+    "aube"
+   ],
+   "image": "data/eds/2026-04/semaines/05.webp",
+   "source": "Image officielle de la leçon (Adventech)",
+   "auteur": "Adventech",
+   "licence": "Droits réservés, sans accord écrit (voir droits_contenus.md)",
+   "pourquoi": "Un marcheur devant un horizon qui s’éclaire : ce que Dieu dévoile peu à peu."
+  },
+  {
+   "semaine": 6,
+   "mots_cles": [
+    "écrits",
+    "bibliothèque",
+    "livres"
+   ],
+   "image": "data/eds/2026-04/semaines/06.webp",
+   "source": "Image officielle de la leçon (Adventech)",
+   "auteur": "Adventech",
+   "licence": "Droits réservés, sans accord écrit (voir droits_contenus.md)",
+   "pourquoi": "Une grande bibliothèque ancienne : les messages mis par écrit et conservés."
+  },
+  {
+   "semaine": 7,
+   "mots_cles": [
+    "écouter",
+    "shofar",
+    "appel"
+   ],
+   "image": "data/eds/2026-04/images/07.webp",
+   "source": "https://www.pexels.com/photo/18183070/",
+   "auteur": "lucas oliver",
+   "licence": "Licence Pexels (usage libre)",
+   "pourquoi": "Une corne sonnée au couchant : « Écoutez donc ! », un appel à prêter l’oreille."
+  },
+  {
+   "semaine": 8,
+   "mots_cles": [
+    "interpréter",
+    "Bible ouverte",
+    "étude"
+   ],
+   "image": "data/eds/2026-04/semaines/08.webp",
+   "source": "Image officielle de la leçon (Adventech)",
+   "auteur": "Adventech",
+   "licence": "Droits réservés, sans accord écrit (voir droits_contenus.md)",
+   "pourquoi": "Un doigt qui suit le texte : lire attentivement pour comprendre."
+  },
+  {
+   "semaine": 9,
+   "mots_cles": [
+    "éprouver",
+    "examiner",
+    "loupe"
+   ],
+   "image": "data/eds/2026-04/semaines/09.webp",
+   "source": "Image officielle de la leçon (Adventech)",
+   "auteur": "Adventech",
+   "licence": "Droits réservés, sans accord écrit (voir droits_contenus.md)",
+   "pourquoi": "Une loupe : « éprouvez les esprits » (1 Jn 4:1), examiner avant de croire."
+  },
+  {
+   "semaine": 10,
+   "mots_cles": [
+    "Parole vivante",
+    "autorité",
+    "lumière"
+   ],
+   "image": "data/eds/2026-04/images/10.webp",
+   "source": "https://www.pexels.com/photo/11937373/",
+   "auteur": "Sesan Osanyinbi",
+   "licence": "Licence Pexels (usage libre)",
+   "pourquoi": "Une Bible ouverte en pleine lumière : l’autorité vient de la Parole (He 4:12)."
+  },
+  {
+   "semaine": 11,
+   "mots_cles": [
+    "prophète",
+    "désert",
+    "lumière"
+   ],
+   "image": "data/eds/2026-04/images/11.webp",
+   "source": "https://www.pexels.com/photo/19477753/",
+   "auteur": "Basit Manzoor",
+   "licence": "Licence Pexels (usage libre)",
+   "pourquoi": "Une silhouette qui avance dans le désert vers la lumière : le prophète envoyé dans les moments décisifs."
+  },
+  {
+   "semaine": 12,
+   "mots_cles": [
+    "Esprit répandu",
+    "ciel",
+    "promesse"
+   ],
+   "image": "data/eds/2026-04/images/12.webp",
+   "source": "https://www.pexels.com/photo/4132994/",
+   "auteur": "Inderpreet Sekhon",
+   "licence": "Licence Pexels (usage libre)",
+   "pourquoi": "Des rayons qui se déversent des nuages : « je répandrai mon Esprit » (Jl 2:28)."
+  },
+  {
+   "semaine": 13,
+   "mots_cles": [
+    "bénédiction",
+    "lumière",
+    "espérance"
+   ],
+   "image": "data/eds/2026-04/semaines/13.webp",
+   "source": "Image officielle de la leçon (Adventech)",
+   "auteur": "Adventech",
+   "licence": "Droits réservés, sans accord écrit (voir droits_contenus.md)",
+   "pourquoi": "Une lumière dorée à travers les arbres : la Parole qui réconforte et bénit."
+  }
+ ]
+}

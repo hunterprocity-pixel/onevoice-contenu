@@ -1,10 +1,865 @@
 {
-  "version": 3,
+  "version": 5,
   "fichiers": [
+    {
+      "chemin": "data/eds/2024-01/couverture.webp",
+      "taille": 28974,
+      "sha256": "0a6ebb9bb8622e7c74e0f0862c158fdccad655fa8a307f73263d66e5a829d37f"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/01.webp",
+      "taille": 8292,
+      "sha256": "1838a8eee4d888a4990598600fc92c4f03b508f9e624ed34c97eecf72f67adb5"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/02.webp",
+      "taille": 9878,
+      "sha256": "324f51c31616339fe094b152dbb76a700d303fae4dd588454fa453becb1e921f"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/03.webp",
+      "taille": 16044,
+      "sha256": "4a545e0af548b53e5f4d34e4200cf83ae21d060cfd51fb1fa3d01d61d3c1bb61"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/04.webp",
+      "taille": 92424,
+      "sha256": "7ca61c877f1899fd15063feac18d5a26bd282e116ddd73b1d8dc9f94bd62dca2"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/05.webp",
+      "taille": 39732,
+      "sha256": "6331eae19cd0289ec6198f186b48d333fa046dbcd7f7580fcdfa984460cadcbc"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/06.webp",
+      "taille": 22574,
+      "sha256": "60c4ec23f5b2bc93f686ad0702f9c96c4da6bc2042e68b0866e3d55a2ca0a087"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/07.webp",
+      "taille": 19170,
+      "sha256": "c8b9567a4c68b77614823f37ed2d6005d10d2349fc7fd328a3fccc5561e595bb"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/08.webp",
+      "taille": 71708,
+      "sha256": "c703ef078eeff63b79b29c83deae8218ced37dcabb80ecaf0e6e26f5ae01bc9e"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/09.webp",
+      "taille": 62056,
+      "sha256": "e448912c8e94bd583db59c4100e22a56c6a3b908b228d781d2f848f9cd01a1d4"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/10.webp",
+      "taille": 53888,
+      "sha256": "52f2695c430837289ed51ce65f4a1b9564f73bb95d373d8914ab9921b6a86838"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/11.webp",
+      "taille": 68394,
+      "sha256": "a0a88f7530b6f8e1964f81f7617ff81d4d9494a21067fb0a8e5fea20c6874170"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/12.webp",
+      "taille": 55362,
+      "sha256": "4d52b8b24f9bf4b5cd794a003772b022b49651ce10a5ad6fb548be72eaf822fb"
+    },
+    {
+      "chemin": "data/eds/2024-01/semaines/13.webp",
+      "taille": 45016,
+      "sha256": "48dde74d8b8c035a6968e92ea1fef0e359bcaa1ffb6fb6c339dacec280e6dbec"
+    },
+    {
+      "chemin": "data/eds/2024-01/trimestre.json",
+      "taille": 545353,
+      "sha256": "1e27b3f06bdc9e9ed78a8264249f046b91c5250859546872b80b5e741d4afb69"
+    },
+    {
+      "chemin": "data/eds/2024-02/couverture.webp",
+      "taille": 48622,
+      "sha256": "799be1b2122ab95585062ff85f650ce73af2f2203c00acb007f8ca4d653a2dd1"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/01.webp",
+      "taille": 19554,
+      "sha256": "70dc188daf6b80192857a7b7174ecb5903d8efe5628a56bc83103200b9e4c08d"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/02.webp",
+      "taille": 98334,
+      "sha256": "9f58db2d463fd6218004bf32eb9f54fbd4bf1b88bed73f84a90e2c0258cbfc3c"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/03.webp",
+      "taille": 35316,
+      "sha256": "3e494fdd28c1ed48faaee23379c8e4d5c7f68b0c66e2da7989d82ab5446da66e"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/04.webp",
+      "taille": 31926,
+      "sha256": "f1c5391d6b1a061869d6572a54a384fe4d5110e567b28f8daa8d533e0ff5941f"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/05.webp",
+      "taille": 75684,
+      "sha256": "f3078d0837f17021d1b2e0a4ff97c608cfb6bee11bbabee6aa2fd3464a09cda7"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/06.webp",
+      "taille": 38974,
+      "sha256": "c247bfe93c39bc12fe4e80dde1f47f68b9ff2511d67f12669ad825cd64b31c75"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/07.webp",
+      "taille": 49226,
+      "sha256": "8f174f2b5f757458d254ad5df54824bda051266233aa6bd9e29f97badce2e1bd"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/08.webp",
+      "taille": 45660,
+      "sha256": "0fcc8df669cf95974b62d3e104deca38eec2e634907f6453d6b94c5cea1c61c4"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/09.webp",
+      "taille": 65980,
+      "sha256": "8dd854a346a1efed4e14bc90b86e9afcb8f464e5ae4c7d91782efd8bac6af7cf"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/10.webp",
+      "taille": 45138,
+      "sha256": "55c3836a6f926c693e03f5e1098542d2bd9462a3634f33d371fea3fba1474191"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/11.webp",
+      "taille": 7150,
+      "sha256": "f1609c4d8ff2dc342cc425167a241325b4c66df212c3e88cbdb179abb1051cdf"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/12.webp",
+      "taille": 8164,
+      "sha256": "e8b972756dfdf75028c1bb9966a6d4833d300058dce4f8b0450ea84620bd9a04"
+    },
+    {
+      "chemin": "data/eds/2024-02/semaines/13.webp",
+      "taille": 4088,
+      "sha256": "701af3c6fb7ef7f84595124615dd3235f16c633129f236f46f051d22ff83f19a"
+    },
+    {
+      "chemin": "data/eds/2024-02/trimestre.json",
+      "taille": 578897,
+      "sha256": "0091731612e56f0ef7c60b8931747399483086e56717f4ecf2d352653291d893"
+    },
+    {
+      "chemin": "data/eds/2024-03/couverture.webp",
+      "taille": 58700,
+      "sha256": "3f686cf596885ee023fdf548ed84eb8ce7c1683ce70aeb608fc8f47f252db6a0"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/01.webp",
+      "taille": 14656,
+      "sha256": "de500870bc520d492601f85cd0495c4b824904992e9b02141a9d7970f991df44"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/02.webp",
+      "taille": 57882,
+      "sha256": "b4d2707bebe549f12ec52b9a8a875e45651330ee201ae1958139faad3dbe46fb"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/03.webp",
+      "taille": 17676,
+      "sha256": "3910de62dd79b4ae1fa4a0bd8f467fc3d6d33844b8051c57a3125d90a85aa391"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/04.webp",
+      "taille": 29058,
+      "sha256": "59a0158e9339800cd064faec08c00f20118dc53aa0191e57865bbae299e3352a"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/05.webp",
+      "taille": 18602,
+      "sha256": "f715b8e0011f36fa56850e61e55485edb99cea15a339cd71076a298f2c4fc023"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/06.webp",
+      "taille": 41132,
+      "sha256": "2b1ed98852eacbca153971f8f6daee88847cf50024a497768bb35b8d3abac569"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/07.webp",
+      "taille": 31178,
+      "sha256": "7f61f7a1c9b7eb5d1426a5965f69c5f076326b665cef8c4ac4df8e7a664f4fa7"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/08.webp",
+      "taille": 19636,
+      "sha256": "3a11991fba5a6449ad87456947197bee7ef1d9c5b941c36d3f2d34991975a239"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/09.webp",
+      "taille": 60282,
+      "sha256": "3591c70773053084ac4f472f347572488f55466cc9400f75715991ae2e6474da"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/10.webp",
+      "taille": 33018,
+      "sha256": "7a57280862f0144865d8fb75c70ec08105e5d4586703e05d9e0ef8043cae1de6"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/11.webp",
+      "taille": 48858,
+      "sha256": "4aadc4011ecbd55790ed27ec2b590a4086187b62738d53e24b1d8465406b2c65"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/12.webp",
+      "taille": 52168,
+      "sha256": "93b57da1326c84c79bd151eda4d6b4906aadf0b380adf8ec21050a20c5e371c5"
+    },
+    {
+      "chemin": "data/eds/2024-03/semaines/13.webp",
+      "taille": 62710,
+      "sha256": "e98e8435e9685579de7e28f45b850b117cfd4bfef6f3aa59d60d63535d62a05c"
+    },
+    {
+      "chemin": "data/eds/2024-03/trimestre.json",
+      "taille": 540620,
+      "sha256": "85c7dc00604b6956052f0e79eefb61f0fd5558509d293c1edb4ee235af9261c3"
+    },
+    {
+      "chemin": "data/eds/2024-04/couverture.webp",
+      "taille": 38150,
+      "sha256": "d67fed98af06f390f28245cf7b6f2428c94879e43547789e09e92148dd4a4694"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/01.webp",
+      "taille": 22446,
+      "sha256": "3367b4e661cdc7744be0df040ad08a7c8440b947947933233191e1760c1bf294"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/02.webp",
+      "taille": 33268,
+      "sha256": "46037b190f32738e3f7d9fcf16ad8c54fae87c93837a2170f46166abc2951fbe"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/03.webp",
+      "taille": 17374,
+      "sha256": "f91992b3ce080c6bc438474e76c3111beada43b85ed09f3175536e4b354b4984"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/04.webp",
+      "taille": 65760,
+      "sha256": "cdcd65a07111e648671bb0bbd05262035c67a1ca482f566806e6255ee84223f6"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/05.webp",
+      "taille": 55040,
+      "sha256": "e6276de0bdc8033c1d20b1a36794265d9f06c0fe5ce7dc00290e8df93958bae2"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/06.webp",
+      "taille": 30252,
+      "sha256": "aa4aab0657be2da744219adcb1955ca359fcd1690b19b36effe5acb9aac7981e"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/07.webp",
+      "taille": 68760,
+      "sha256": "64f8d8dc1b6873bbe63ffa8f87002a9b699ffe88d2f20a248b73d107ae46e574"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/08.webp",
+      "taille": 54416,
+      "sha256": "0049d88e00704bbbdace4d31d63d799d519a1f49b646daa7ee8f2cde7506b4ae"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/09.webp",
+      "taille": 63160,
+      "sha256": "d4a76a3a5039827cca5b4d2e0ba36c17a6423178375af91ee5e3d0a65c73bcdd"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/10.webp",
+      "taille": 28480,
+      "sha256": "b4c15a6f01810c4ed7d7af8904e7ff5ef1bc17cea4a2da43917c2fcdfdf0b17e"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/11.webp",
+      "taille": 40148,
+      "sha256": "dbe609edb2cb03a90caa6c8c214222528020b302a313ee258e9639fbf1e06313"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/12.webp",
+      "taille": 30272,
+      "sha256": "318949c67aaf0aa8cf386a3689e52c48b8e476e2fafee26e96c3b90a8201f37b"
+    },
+    {
+      "chemin": "data/eds/2024-04/semaines/13.webp",
+      "taille": 23216,
+      "sha256": "c3ec3d9ac12fe1e4ed0ed75e41dfba6e6df467674445fd2c95e0d4511fb06149"
+    },
+    {
+      "chemin": "data/eds/2024-04/trimestre.json",
+      "taille": 536089,
+      "sha256": "3be701cc5eeecf9b8ba968147c1ae7c3ba164e7a757fe1d624f8784fb7b930d2"
+    },
+    {
+      "chemin": "data/eds/2025-01/couverture.webp",
+      "taille": 42600,
+      "sha256": "dfd800b081259e53f6b9fecb81ce3e02e395afa3c4c28bbd4cd4222644ed2988"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/01.webp",
+      "taille": 14752,
+      "sha256": "b67964b6f1d7f518669c8c6211951dc25d77e5cb38e9d79809017afd192bd87d"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/02.webp",
+      "taille": 21092,
+      "sha256": "d71c8d8e45484667928f17fa1e2016bae7750156722131f87905ab063ee9d611"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/03.webp",
+      "taille": 47340,
+      "sha256": "e0ae4f9ebcc0ae47221c6c624d520a16cfeef2e97d0d11060fbbd920b2137e5e"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/04.webp",
+      "taille": 17110,
+      "sha256": "eea5f3231e6ccac2eeda874be88db4b53bb94cff32354d43e2a6132a6d32dcf1"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/05.webp",
+      "taille": 22192,
+      "sha256": "8ccb4fc398cf9080863205c6b31c0501987b57319e8f5f0cfbc76c7a56e3f67f"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/06.webp",
+      "taille": 25806,
+      "sha256": "26c120575fc04860be16d75c1818f984306f957fe6abe2989b3a3760246b205a"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/07.webp",
+      "taille": 73702,
+      "sha256": "9fa97014ca1e51ff1c087b76bc74b3ad74fa995c4b70fc3cadae82dad4c47f97"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/08.webp",
+      "taille": 5690,
+      "sha256": "4f3e6ce5abd6c1542dd16a5c046a7fa767bb479ed48797777ddfe78d88f71c1d"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/09.webp",
+      "taille": 10024,
+      "sha256": "9177fb98a243b7a5c096ee2c39ab08400232b8cfb24ffbfdadecdacdfe46e291"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/10.webp",
+      "taille": 13050,
+      "sha256": "3f9d159d69cfbf98769e19e354fdb2a7a750b7f10b0cd2963c3834f65286ade1"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/11.webp",
+      "taille": 17140,
+      "sha256": "7ee1374fb53d2a354209f8c03dc5c5333fd90a9c85c749f8e943b3b936317004"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/12.webp",
+      "taille": 6232,
+      "sha256": "61e6880a00fc931f5358e12d3bf6dc5b0c0575493d1b4ddbeaeebb261cc9e7dc"
+    },
+    {
+      "chemin": "data/eds/2025-01/semaines/13.webp",
+      "taille": 13354,
+      "sha256": "5433a89ba7aa3fac67092745d50e15205893f536d8f3a06e1e18ce970947665e"
+    },
+    {
+      "chemin": "data/eds/2025-01/trimestre.json",
+      "taille": 518399,
+      "sha256": "540749fb126c7a5b16c740cf23c3b24ebc01558f8db28672385a0c1db716542a"
+    },
+    {
+      "chemin": "data/eds/2025-02/couverture.webp",
+      "taille": 73456,
+      "sha256": "3890ae640a95236292f8d918422ec06a9571e7438ecc369bd93b8a6ebadca4a2"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/01.webp",
+      "taille": 34492,
+      "sha256": "01693401d0165bf247eba9877d9b483099036e7313b0ab90fed76a51be64e8d9"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/02.webp",
+      "taille": 15252,
+      "sha256": "249ede97d2a7a72619921b49ce195c56465b1c38b5802ba575517736692e1e20"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/03.webp",
+      "taille": 80350,
+      "sha256": "1713d8cdc850760da75e5549bd03f710ce2bd337147f5024e7b0c82a186b794a"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/04.webp",
+      "taille": 78000,
+      "sha256": "80c419ff0c54bf6b45bc642f4ac42ae5ee9156a143f0d36215a646238201b07a"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/05.webp",
+      "taille": 65676,
+      "sha256": "9cdb77d4cd960001d8c68bc9c9529a9e3c905ae3febce356798003e61500422a"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/06.webp",
+      "taille": 40982,
+      "sha256": "0510a683a6930ec952dfdb3f81da715ea4eb90a5d3211da6ab9ebe8b46e4408a"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/07.webp",
+      "taille": 21602,
+      "sha256": "ea8336f5effeda1c16bbb9b2122915adba0be541305bdcd33d7937a0f77d8696"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/08.webp",
+      "taille": 25230,
+      "sha256": "f40bf55dd0a21a4dba6a483216960c5ce94adaa69e314d79c08ef65e2709a571"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/09.webp",
+      "taille": 20484,
+      "sha256": "af88dd51f626fe58416be8b987c7dbf5cd4c8d0cdd37519556f5655b95316bee"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/10.webp",
+      "taille": 27328,
+      "sha256": "83d7e6de55960cb2f40a013f3d22c975401befc6182d051125fe1c4843ca872f"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/11.webp",
+      "taille": 17936,
+      "sha256": "2a30adb44d90b9afd835d0e5bd1cef549868a3aa430ad3f86bbc4a4409258777"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/12.webp",
+      "taille": 73272,
+      "sha256": "42de8084e6dbbd3bab33034bf5d43b730296473b9f255047b3913dfc77dfd752"
+    },
+    {
+      "chemin": "data/eds/2025-02/semaines/13.webp",
+      "taille": 70238,
+      "sha256": "a0154e9df33a8c9be8576e0f8ffe41737db6cdfe5b9cda3666cb68471794ef9b"
+    },
+    {
+      "chemin": "data/eds/2025-02/trimestre.json",
+      "taille": 519586,
+      "sha256": "67d283a06d7dfcf3e8f52bcf8b1dd4f38217d9c1296b82298d7fc3ecd528aba0"
+    },
+    {
+      "chemin": "data/eds/2025-03/couverture.webp",
+      "taille": 47740,
+      "sha256": "006da070ed5d5615d519ca18522a47e792b210b7f40ae9f087e9e8c7ad255bdc"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/01.webp",
+      "taille": 80356,
+      "sha256": "f179154cb0bfb6917413de7055877f26faa91b057bbdd5b1d4822d574c0b1e61"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/02.webp",
+      "taille": 59820,
+      "sha256": "c8159e24b7a40945dcbe3c8eec4a70e5a4c18dc86280ce4fb78d6446b1f87c42"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/03.webp",
+      "taille": 46378,
+      "sha256": "57bbd249e099c1c716ac1fc01b86992ad108ca39b556184f76cbbc4ba70aa25f"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/04.webp",
+      "taille": 31002,
+      "sha256": "e8f767787b372e886adf5ddebfb6a7d963504961d99b0b270c1dfd68b94a56a6"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/05.webp",
+      "taille": 25728,
+      "sha256": "956b7bd5d12523c4f2d98de84f2c3e5c05fe4c7d68978c3d6a740aae5590c5aa"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/06.webp",
+      "taille": 60870,
+      "sha256": "a9500e4349bf3ad40722bb8269633b95aed19cb5eadcc20006d1d8d9481eb299"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/07.webp",
+      "taille": 61778,
+      "sha256": "e15d2513af66a6f4f776b21adf207c51becd01283e190677f9d2bf1fdb02c722"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/08.webp",
+      "taille": 44970,
+      "sha256": "a93b7e8c97eb43d8936c71098d5601da7485e3080577422ce598308e58802e1f"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/09.webp",
+      "taille": 8348,
+      "sha256": "b23b6d6957b9681ec98de1a2ddb70826c60718b0647ba3864f1ba2cb602c8139"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/10.webp",
+      "taille": 23458,
+      "sha256": "1f7cf3e50505900b246001f43d597971aa7709067936d737677891fa0baf0421"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/11.webp",
+      "taille": 15486,
+      "sha256": "688a6897334f72e9fe20d7ffec8b740584039ac78e3ae9128cc9448edb81b839"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/12.webp",
+      "taille": 16686,
+      "sha256": "484c519468bfd1d9915c34d8d36abdf12a5f2b469f3680699b36741fb97e43e3"
+    },
+    {
+      "chemin": "data/eds/2025-03/semaines/13.webp",
+      "taille": 7356,
+      "sha256": "9eb7a0add64d46451bb47eda29ab1c3595a168626c39b9d0ecf38e0b53bb5a6e"
+    },
+    {
+      "chemin": "data/eds/2025-03/trimestre.json",
+      "taille": 519106,
+      "sha256": "ac8ad4f1e99dbb588fbcfe1cfc9a733fde80572c4a94951cbeb365ea4c19d277"
+    },
+    {
+      "chemin": "data/eds/2025-04/couverture.webp",
+      "taille": 62750,
+      "sha256": "b2f830a869ff023679889724ead44a45ad0bc558e56d01e0a47e6f6ee2e5aed0"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/01.webp",
+      "taille": 39426,
+      "sha256": "826c9336032b1045ea7336a8cc8959a0f2b395c168506ec3c0af7546d62089e8"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/02.webp",
+      "taille": 17904,
+      "sha256": "50c3a2182b0234d2eff3bff75fb744aed44220a19c2bdab52be58e9aa1afd79d"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/03.webp",
+      "taille": 28372,
+      "sha256": "9ef865b490e78daef6aeec81220e7d410c8820399a1f721c347746796c3b9a2d"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/04.webp",
+      "taille": 18790,
+      "sha256": "cf61673d50f728e05efd0bac4216c681e4b143af6d6eb006f27433a2c148da04"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/05.webp",
+      "taille": 77258,
+      "sha256": "e00abce8beb2288ceed41cd621ffc5d186b5ad895cad1dd2170d2ccaeadef9fc"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/06.webp",
+      "taille": 57126,
+      "sha256": "18aa4a222b11d3916381586227ad77f0dba441ae543e0bdf2ab482d32f6286d2"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/07.webp",
+      "taille": 40874,
+      "sha256": "e9a98b94693765857e0aa5a62c1a7b3d1f2f620168c879ae83e7dbeb0ff59300"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/08.webp",
+      "taille": 4596,
+      "sha256": "6099a18db0ec1c84e1a6c63901e36e6f100ebe9bbcfcc91fdd2d088dc2f9e117"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/09.webp",
+      "taille": 66262,
+      "sha256": "25365898e85a7d69955faf4929ea33518101bdd8c6094f33ba878ff7b32c9da9"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/10.webp",
+      "taille": 7432,
+      "sha256": "adc0ad0c1645916693bd4f949f4ada280cea2bd754d8d32e7cb66607fce2e918"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/11.webp",
+      "taille": 42174,
+      "sha256": "be761aa72886268adaa9dc7a8953e636a9e11d39d52ca37813a2cea39adf6190"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/12.webp",
+      "taille": 15978,
+      "sha256": "3acc796e96432d8b9c691243dcf22175a6be44001a23210695a27e1894151f22"
+    },
+    {
+      "chemin": "data/eds/2025-04/semaines/13.webp",
+      "taille": 62244,
+      "sha256": "badbdbcf7a304f8ba6b77f9493ca1dadcaea0eaa20cbada96ee8d881e1f3409e"
+    },
+    {
+      "chemin": "data/eds/2025-04/trimestre.json",
+      "taille": 538223,
+      "sha256": "943508e122a97b26ca27dde9f76a002be5b73cdb68230d0ba95095e646a9a09a"
+    },
+    {
+      "chemin": "data/eds/2026-01/couverture.webp",
+      "taille": 58600,
+      "sha256": "9783bc1dc45dae12a511ba1834154e8aad1b3878107497684f0c940398e08c19"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/01.webp",
+      "taille": 55300,
+      "sha256": "b373b8a84af548ada920eb6e95cfb99ad0d896a86727decfded2bee1531a7c6a"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/02.webp",
+      "taille": 11970,
+      "sha256": "ef5087e4e3c2adebd3064bb03adb21dafda041e0944d9f12424f1885a887e3f4"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/03.webp",
+      "taille": 41182,
+      "sha256": "6effe6e40f43ba9b412035fd6ca4c548e2e09792b0704ab2d84f4a95dd7aad2b"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/04.webp",
+      "taille": 26032,
+      "sha256": "5f0c853284eb9990491d4976658ffa1cb659a391bfe1d1d5321103e30b9e9312"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/05.webp",
+      "taille": 51118,
+      "sha256": "22bd347b82c8b6362e302bf9e6839e6d8ab187a3e0d19a2bf14ef28c77bc07b3"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/06.webp",
+      "taille": 7342,
+      "sha256": "938fb7e8795db7040f7001310c5f2579000d5a3f383c4458a3c833e7ba35a616"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/07.webp",
+      "taille": 36290,
+      "sha256": "a9d811f59f5a14fb4b160e7911b2ef1d28e8b02e7a9fc28995e102a1bcdecefd"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/08.webp",
+      "taille": 12740,
+      "sha256": "d9c0e585347a80ca3d98bc5154ebda8a6175a54e56044beb7b2d43391fa609b0"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/09.webp",
+      "taille": 22256,
+      "sha256": "a7e4d965e00589b70888bfe59cd2549f48ed399177cecf2bf67621e35110107e"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/10.webp",
+      "taille": 14588,
+      "sha256": "c3a485be3eefeec9d957966090310588f217874e5e29232559a18f1f0540b626"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/11.webp",
+      "taille": 18752,
+      "sha256": "bb6be7106f05535a14e01455e1583360886d8f4cb6574fc2fe21234391aa6c2b"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/12.webp",
+      "taille": 58658,
+      "sha256": "f66727020bb2d001fc01f4f1347cb00bea1dde4fbc7c4fb09392ec272d40616a"
+    },
+    {
+      "chemin": "data/eds/2026-01/semaines/13.webp",
+      "taille": 29024,
+      "sha256": "6481820861221bf03cc0c7bacfc21216ace18d3ab3a5d07b82854789ea11efb2"
+    },
+    {
+      "chemin": "data/eds/2026-01/trimestre.json",
+      "taille": 538189,
+      "sha256": "a0529e63a52828a9c0c4882b9dfd5516c7418c9b350693635c82662ae5ee0e15"
+    },
+    {
+      "chemin": "data/eds/2026-02/couverture.webp",
+      "taille": 53910,
+      "sha256": "e60e0abc953fe2e9588c5612e48c9510c7dfe9faad2bc5dfd46764162b804f77"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/01.webp",
+      "taille": 51158,
+      "sha256": "05209512c725589a76044a7469ebef263bebaea241727c3fd544f21fd6f5346f"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/02.webp",
+      "taille": 5138,
+      "sha256": "05b6dc84df6dafd2d56fe0761551c4becb9b674c72867bee7ae51177714a31be"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/03.webp",
+      "taille": 101616,
+      "sha256": "3d3bad89576999941d15693b72dc707a453e540831b45429cdda6293be90e784"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/04.webp",
+      "taille": 37124,
+      "sha256": "59ce174771bb22252d50165598a090d946dc85e3a273017f853c0a4a6aeeb132"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/05.webp",
+      "taille": 26840,
+      "sha256": "eeb4f7dde655c616ef62a7e4591b534e5825c5dfbfbb0610057e9edb830bdcb2"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/06.webp",
+      "taille": 49836,
+      "sha256": "3e72f3e95f83465daf3b68b978ef32a7409ca375aa4f3e824b624fc13547abb8"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/07.webp",
+      "taille": 10870,
+      "sha256": "7972882e76c34dad11f2f791d7598e32c1ff40a831517c1e3831ae9432979084"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/08.webp",
+      "taille": 17476,
+      "sha256": "b9b460db353f2831ff6a88a4d4b1fef30fa01097876807e319046997f81e4150"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/09.webp",
+      "taille": 23202,
+      "sha256": "7a1fd654c752bf9c96b3cc435e7590ce8dbce3d5dc68a9b33b38a04818af66bf"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/10.webp",
+      "taille": 14062,
+      "sha256": "eeb536bf4bde1dd8a920e9c9b03cf92640508d4154ce544d7e7cf8296abecf45"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/11.webp",
+      "taille": 18460,
+      "sha256": "ee1ce228bb281954ac6ac05d77c87226c19258d5dabb91e6c0e7c0a1f504d236"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/12.webp",
+      "taille": 12876,
+      "sha256": "29fa67b2994fbceedb9e2c28c1a86a9c4674b3d3e85022b29b110392a2f22d13"
+    },
+    {
+      "chemin": "data/eds/2026-02/semaines/13.webp",
+      "taille": 44816,
+      "sha256": "81b5fe18f014583300aa6c6daae4ef5c77fa87f74959a4bcd93fba45e6488c80"
+    },
+    {
+      "chemin": "data/eds/2026-02/trimestre.json",
+      "taille": 549343,
+      "sha256": "bfadc4e9df8b9c69d221faab50f23df5fbd306266316154ef3919b7d01d51f1d"
+    },
+    {
+      "chemin": "data/eds/2026-03/couverture.webp",
+      "taille": 72114,
+      "sha256": "3913a242768b493e6917444479d3992ee9b0eb03bf6d769cb58daaad92bc1336"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/01.webp",
+      "taille": 78710,
+      "sha256": "fefcb8b70ca384afdfbe425ad1c3254075926b2acd8a79e8845231ff306b8325"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/02.webp",
+      "taille": 21654,
+      "sha256": "30d37697d741ad75155bc3282e42ca66d15c158344a7f1fa2ae97b418c61f9e6"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/03.webp",
+      "taille": 14402,
+      "sha256": "aba497c309dcbcff7babd155b498508ffe26e7ed8d362a4bcb598e46ae6cdac7"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/04.webp",
+      "taille": 12730,
+      "sha256": "1c6a84ecae1b3441189cebc03a74bf961f098968e94268ee84b597452e8f58d2"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/05.webp",
+      "taille": 69282,
+      "sha256": "d30ff585139bab5e3bb13d05b056bc2807e1c18f48b0b2a02ef973777a4a23bd"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/06.webp",
+      "taille": 35346,
+      "sha256": "4643b7ff15100e4189600294785af612548be9661eaaf7fc4182f40cf5b59c15"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/07.webp",
+      "taille": 36100,
+      "sha256": "a8b7f94ccd756d599dde74881702c2ec6299c44d5be3fb1df1c6be6837492eb3"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/08.webp",
+      "taille": 25774,
+      "sha256": "3d926744a3f5f4f6db4d0d2e2d41cfddc68cfa10cdc4584e4ba8b0b4fa216479"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/09.webp",
+      "taille": 76446,
+      "sha256": "76a09f5f355553aaa1f5ea34d028abaa3c3867052c6d510ab8067d38b74ad410"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/10.webp",
+      "taille": 59234,
+      "sha256": "cf36641c753574efb34628bf7bca21065602de7ade2a61e40c6a2aef6bdc151a"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/11.webp",
+      "taille": 77320,
+      "sha256": "f44b8bf2b873845e5f64ba7b30f854cf5320ac5fe517cf59eb7d8d2c6f8205de"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/12.webp",
+      "taille": 8200,
+      "sha256": "3b0e8d542139a5360dbee574ba9809a85df4eac67da427b54e9cf7a1934fee07"
+    },
+    {
+      "chemin": "data/eds/2026-03/semaines/13.webp",
+      "taille": 61590,
+      "sha256": "94f37fc38e1a9dc149cdc45c1f199bb70fddabfb6f2218dd3e67ab2fa6588734"
+    },
+    {
+      "chemin": "data/eds/2026-03/trimestre.json",
+      "taille": 537930,
+      "sha256": "d8488896d94e576121b643345fc72bc2885a360140b6b90e22cd47cc7ade0bce"
+    },
     {
       "chemin": "data/eds/2026-04/couverture.webp",
       "taille": 40742,
       "sha256": "955deb806cab4b81e755db289145534ae4c556af8ef640f266b6ff5900fc866a"
+    },
+    {
+      "chemin": "data/eds/2026-04/images.json",
+      "taille": 5210,
+      "sha256": "5a46efed92e5651a00863391f1fa20adb9074fae19aa4d45aeddb7e5406acdcd"
+    },
+    {
+      "chemin": "data/eds/2026-04/images/02.webp",
+      "taille": 34886,
+      "sha256": "2654d7529d4a2b6285f4adc553ec314c8d8465bcab5af1b4dfe6efb93ee9c318"
+    },
+    {
+      "chemin": "data/eds/2026-04/images/07.webp",
+      "taille": 17670,
+      "sha256": "ed899d1ad916d007ac89a42c760155966e7a18da06e4a29fd9be207c0bf14ced"
+    },
+    {
+      "chemin": "data/eds/2026-04/images/10.webp",
+      "taille": 79398,
+      "sha256": "707cef4e6265364aa715ac8f71dce65fb1a7fa0cdf66cb0b58aa244af17ac72d"
+    },
+    {
+      "chemin": "data/eds/2026-04/images/11.webp",
+      "taille": 22702,
+      "sha256": "120895a414dfec9adf59038d63d6bb6bfe03e5b7004d064fd626e86f03f087e6"
+    },
+    {
+      "chemin": "data/eds/2026-04/images/12.webp",
+      "taille": 12674,
+      "sha256": "6691a96ed17fccbc72d563ba28d5cad4d8525b35783520ab94d8bebc304b01bb"
     },
     {
       "chemin": "data/eds/2026-04/semaines/01.webp",
@@ -78,8 +933,8 @@
     },
     {
       "chemin": "data/eds/catalogue.json",
-      "taille": 1124,
-      "sha256": "11dd35be80f74dd7ad420643416129d53bd883827638db4ef8b09a19473127a6"
+      "taille": 3818,
+      "sha256": "a5ec102bc346d56695ddf2b141cd56ab2b06eb66de68d232f2986bf669c9910d"
     },
     {
       "chemin": "data/images.json",
